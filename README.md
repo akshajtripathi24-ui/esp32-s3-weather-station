@@ -185,7 +185,7 @@ arduino-cli upload  --fqbn esp32:esp32:esp32s3:CDCOnBoot=cdc -p COM5 firmware/we
 
 Every 5 seconds the Serial Monitor also prints a status line with all readings, the MQ-135 resistance and the PMS5003 good/bad frame counts.
 
-Want to try the dashboard without hardware? Extract the HTML from `dashboard.h`, open it with `?demo` at the end of the URL, and it runs on sample data.
+Want to try it without hardware? The [project page](https://akshajtripathi24-ui.github.io/esp32-s3-weather-station/#try) runs the whole station in your browser: the firmware and the dashboard's connection code copied into JavaScript, so you can change the room, unplug sensors and turn off the Wi-Fi. You can also extract the HTML from `dashboard.h` and open it with `?demo` at the end of the URL to run the real dashboard on sample data.
 
 ---
 
@@ -345,7 +345,9 @@ Set **Tools → USB CDC On Boot → Enabled**, select the right port and use **1
 │       ├── dashboard.h           # dashboard HTML/CSS/JS served at "/"
 │       └── secrets.example.h     # copy to secrets.h (gitignored)
 ├── docs/
-│   └── index.html                # GitHub Pages project site
+│   ├── index.html                # GitHub Pages project site (part of akshajtripathi24-ui.github.io)
+│   ├── station.js                # the firmware + dashboard connection in JavaScript, for the simulator
+│   └── wx.js                     # the page's simulator, dashboard and code viewer
 ├── images/                       # photos & screenshots
 ├── LICENSE
 └── README.md

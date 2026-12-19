@@ -65,9 +65,9 @@ The firmware runs a **fully non-blocking loop**: there are no `delay()` calls, e
 | 1 | Pressure sensor | [BMP280 module, pre-soldered](https://www.amazon.com/dp/B0CD4PQZGQ) | I²C address 0x76 (SDO→GND) or 0x77 |
 | 1 | Gas sensor | [MQ-135 air quality module](https://www.amazon.com/dp/B0DQHJFCLD) | Use the analog **AO** pin. Needs a 24–48 h burn-in. |
 | 1 | Particulate sensor | [PMS5003 with adapter cable](https://www.amazon.com/dp/B0B1DQKV4N) | 5 V supply, 3.3 V logic UART |
-| 1 | Power module | *HW-131 breadboard power supply* | Dedicated 5 V rail for the high-draw parts |
+| 1 | Power module | [HW-131 breadboard power supply (store search) ↗](https://www.amazon.com/s?k=HW-131+breadboard+power+supply+module) | Dedicated 5 V rail for the high-draw parts |
 | 1 | Breadboard + jumper wires | [Breadboard kit, M-M / M-F / F-F wires](https://www.amazon.com/dp/B09VKYLYN7) | Full-size and half-size boards |
-| 2 | Resistors | 10 kΩ + 20 kΩ | Voltage divider for the MQ-135 AO (see [Wiring](#wiring)) |
+| 2 | Resistors | [10 kΩ + 20 kΩ (resistor kit, store search) ↗](https://www.amazon.com/s?k=resistor+assortment+kit) | Voltage divider for the MQ-135 AO (see [Wiring](#wiring)) |
 
 ---
 
